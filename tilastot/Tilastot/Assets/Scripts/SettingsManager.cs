@@ -48,4 +48,12 @@ public class SettingsManager : MonoBehaviour
         // Varmistaa, että asetukset tallennetaan välittömästi
         PlayerPrefs.Save();
     }
+    public void ResetSetting()
+    {
+        PlayerPrefs.DeleteAll();
+        jumpKeyInput.value = 0;
+        volumeSlider.value = 0.5f;
+        sensitivitySlider.value = 1.0f;
+        graphicsDropdown.value = 1;
+    }
 }
