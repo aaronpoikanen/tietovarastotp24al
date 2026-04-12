@@ -261,7 +261,7 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 180864883242956639, guid: bc65e9a6227545d459d1910de3b77bd8, type: 3}
   m_PrefabInstance: {fileID: 441397595}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &191287127
+--- !u!114 &191287130
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -270,7 +270,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 191287126}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7277d572f9bc1814c9424cd3af84c00e, type: 3}
+  m_Script: {fileID: 11500000, guid: 94925aa6a37ba1d40938df4676c45254, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.PlayerPrefsEditor.Samples.SampleScene::SavePoint
 --- !u!1001 &441397595
@@ -351,7 +351,7 @@ PrefabInstance:
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 180864883242956639, guid: bc65e9a6227545d459d1910de3b77bd8, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 191287127}
+      addedObject: {fileID: 191287130}
   m_SourcePrefab: {fileID: 100100000, guid: bc65e9a6227545d459d1910de3b77bd8, type: 3}
 --- !u!1 &519170450
 GameObject:
@@ -737,7 +737,7 @@ GameObject:
   - component: {fileID: 1213751980}
   m_Layer: 0
   m_Name: Pelaaja
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
