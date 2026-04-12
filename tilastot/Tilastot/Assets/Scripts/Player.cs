@@ -23,6 +23,8 @@ public class Player : MonoBehaviour
         }
 
         TakeDamage(1);
+        Load();
+        
     }
 
     private void Update()
@@ -47,6 +49,13 @@ public class Player : MonoBehaviour
     public void Heal(int amount)
     {
         health.Modify(amount);
+    }
+    public void Load()
+    {
+        Debug.Log("Testi: JSON-lataus käynnissä");
+        string json = File.ReadAllText($"{Application.dataPath}/playerData.json");
+        PlayerData playerData = JsonUtility.FromJson<playerData>(json);
+        health.CurrentHealth = playerData.health;
     }
 
 }
